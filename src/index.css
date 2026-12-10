@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* base tweaks */
+body { @apply bg-white text-gray-800; }
+.container { @apply mx-auto px-4 max-w-6xl; }
